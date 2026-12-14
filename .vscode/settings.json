@@ -1,0 +1,36 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "explicit",
+    "source.organizeImports.biome": "explicit"
+  },
+  "editor.defaultFormatter": "biomejs.biome",
+  "editor.formatOnSave": true,
+  "editor.rulers": [100],
+  "files.eol": "\n",
+  "files.readonlyInclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "files.watcherExclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "search.exclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.test.ts",
+    "*.tsx": "${capture}.test.tsx, ${capture}.test.ts",
+    "package.json": "pnpm-lock.yaml, pnpm-workspace.yaml, .npmrc, .nvmrc, lefthook.yml, biome.json, components.json, tsr.config.json, .env, .env.local",
+    "tsconfig.json": "tsconfig.*.json",
+    "vite.config.ts": "vitest.config.ts, playwright.config.ts",
+    "README.md": "AGENTS.md, CLAUDE.md"
+  },
+  "json.schemaDownload.trustedDomains": {
+    "https://ui.shadcn.com/": true
+  },
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}
